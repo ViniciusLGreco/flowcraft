@@ -1,5 +1,5 @@
 # Flowcraft — Visual Journey Studio
-[Português](README.md)
+[Português](README.md) · [Live demo](https://viniciuslgreco.github.io/flowcraft/) · MVP 1.0.0
 
 A visual workspace for authoring, reviewing, and simulating digital journeys before mockups. Available in English and Brazilian Portuguese, with light and dark themes.
 
@@ -37,3 +37,7 @@ Static diagrams leave reviewers to trace branches and dead ends by hand. Flowcra
 Drafts live in the browser, and JSON v1 supports backup and handoff. Validation checks graph structure; simulation follows the choices made in the current session.
 
 [Architecture](ARCHITECTURE.md) · [Atlas design system](DESIGN.md) · [Diagnostics](docs/media/diagnostico.png) · [Mobile simulator](docs/media/simulador-mobile.png)
+
+## License
+
+Distributed under the [MIT License](LICENSE).

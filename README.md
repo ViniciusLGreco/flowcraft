@@ -1,5 +1,5 @@
 # Flowcraft — Visual Journey Studio
-[English](README.en.md)
+[English](README.en.md) · [Demonstração online](https://viniciuslgreco.github.io/flowcraft/) · MVP 1.0.0
 
 Estúdio visual para desenhar, revisar e simular jornadas digitais antes dos mockups. Disponível em português e inglês, com temas claro e escuro.
 
@@ -37,3 +37,7 @@ Diagramas estáticos deixam a revisão de alternativas e becos sem saída a carg
 O rascunho fica no navegador e o JSON v1 permite backup e troca de arquivos. A validação cobre a estrutura, enquanto a simulação exercita as escolhas feitas na sessão.
 
 [Arquitetura](ARCHITECTURE.md) · [Identidade Atlas](DESIGN.md) · [Diagnóstico](docs/media/diagnostico.png) · [Simulador mobile](docs/media/simulador-mobile.png)
+
+## Licença
+
+Distribuído sob a [Licença MIT](LICENSE).
